@@ -17,8 +17,6 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.
 https://jmp2.uk/stvp-DE23000015Y
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Z83PwNJ.png",Deluxe Winter
 https://jmp2.uk/stvp-DE340000678
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
-https://jmp2.uk/stvp-DEBD3800001QD
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4Nx2nPp.png",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NYkMamU.png",One Adria
@@ -191,8 +189,12 @@ https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/G3ld5cc.png",BB BLACK!
 https://bblackcaribbean.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
+https://jmp2.uk/stvp-DEBD3800001QD
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3vbgWWT.png",Hip Hop TV
 https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FSvoyqY.png",Number 1 Rap
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dCMIG98.png",Planeta 4K
 http://185.97.73.187:11000/play/planeta4k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mohxgzu.png",Persiana Music
@@ -229,8 +231,6 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/mas
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/y4kNV3Q.png",70-80 TV
 https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FSvoyqY.png",Number 1 Rap
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9OPoXQG.png",PowerTürk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/driabBO.png",PowerTürk Akustik
