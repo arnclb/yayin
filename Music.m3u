@@ -73,7 +73,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZM4PSyq.png",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fiB1VYc.png",Kiss TV
-https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ccdwsWj.png",Company TV
 https://company.fluid.stream/CompanyTV/livestream/index.m3u8
@@ -96,8 +95,6 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/p
 https://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S8448465/zTYa1Z5Op9ue/playlist_video.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CUVAi4u.png",Trace Latina
 https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Dvo1b82.png",VM Latino
-http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/upWkfFr.png",¡Viva Latino!
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/413Mb8j.png",KISS TV
@@ -109,59 +106,11 @@ https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SVG5lkQ.png",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ja6c2YZ.png",KISS KISS
-https://58f12ffd2447a.streamlock.net/KKMulti/livestream/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aUY2KvX.png",Virgin Radio TV
-#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-https://live03-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest.mpd
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rI1wo2l.png",4 Fun
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZEWHe1B.png",4 Fun Dance
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YV27Chs.png",Deejay TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nGRXtM8.png",Music Box
-http://antm.dynu.net:14285/rtp/232.84.3.144:9588
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EwUoWWu.png",Impact TV 2
-https://online.tvimpact.live/hls/impact_tv2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2Wnsf6V.png",MUSIC +
-https://www.musicplustv.hu/musicplus-hls.php?f=live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mohxgzu.png",Persiana Beats
-https://raphls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DIOHX3l.png",Ocko
-http://88.212.7.14//live/test_ocko/playlist.m3u8
-#https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5rtth6J.png",Ocko Expres
-http://88.212.7.14//live/test_ocko_expres/playlist.m3u8
-#https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_expres.stream.1.smil/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yOoPiAa.png",Ocko Star
-https://dash2.antik.sk/live/test_ocko_star/playlist.m3u8
-#http://88.212.7.14/live/test_ocko_star/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5rw9tWy.png",Ocko Black
-https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
-#http://88.212.7.14/live/test_ocko_black/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Mkfv1sw.png",Black
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mFL452f.png",City TV
+https://tv.city.bg/play/tshls/citytv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/G3ld5cc.png",BB BLACK! Africa
-http://edge11.vedge.infomaniak.com/livecast/ik:bblackafrica/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
-https://jmp2.uk/stvp-DEBD3800001QD
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3vbgWWT.png",Hip Hop TV
-https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FSvoyqY.png",Number 1 Rap
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/13C3CPr.png",Panik TV
-https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JWFOYuD.png",Play TV
-http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/W3sGgWd.png",MAD TV
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dCMIG98.png",Planeta 4K
-http://185.97.73.187:11000/play/planeta4k/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bnrKJYe.png",Magic TV Bulgaria
-https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9izrr4d.png",Magic TV Romania
-https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2xDVwOh.png",NRJ Belgium
 https://tv.ngroup.be/live/ngrp:nrj_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/tv60ogG.png",K100
@@ -182,12 +131,15 @@ https://streamsrv2.nets-sr.com:19360/4youtv/4youtv.m3u8
 https://stream12.xdevel.com/video0s975885-2349/stream/chunks_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wgxuYsQ.png",Fun Radio
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ja6c2YZ.png",KISS KISS
+https://58f12ffd2447a.streamlock.net/KKMulti/livestream/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aUY2KvX.png",Virgin Radio TV
+#EXTVLCOPT:http-user-agent=HbbTV/1.6.1
+https://live03-col.msr.cdn.mediaset.net/live/ch-ew/ew-clr.isml/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/J09lNZK.png",Q-Music
 https://stream.qmusic.nl/qmusic/videohls.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7SLYEMG.png",Radio Fomix
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NjvDMvg.png",Radio Audiokiss
-https://master.tucableip.com/audiokisstv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oLuZTMH.png",LRT Opus
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KRr7HTg.png",Hitradio O3
@@ -208,6 +160,47 @@ https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
 https://stream.rtl.lu/data/live/tele/rtlradiowebtv/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/8cpuaG5.png",Radio Number One
 https://56b50ada2d659.streamlock.net/RN1TV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DIOHX3l.png",Ocko
+http://88.212.7.14//live/test_ocko/playlist.m3u8
+#https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5rtth6J.png",Ocko Expres
+http://88.212.7.14//live/test_ocko_expres/playlist.m3u8
+#https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_expres.stream.1.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5rw9tWy.png",Ocko Black
+https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
+#http://88.212.7.14/live/test_ocko_black/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Mkfv1sw.png",Black
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/G3ld5cc.png",BB BLACK! Africa
+http://edge11.vedge.infomaniak.com/livecast/ik:bblackafrica/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
+https://jmp2.uk/stvp-DEBD3800001QD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3vbgWWT.png",Hip Hop TV
+https://3ff10b5c36cb4729a63d9a2eb5e629f7.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/Samsung-it_HipHopTV/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FSvoyqY.png",Number 1 Rap
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rI1wo2l.png",4 Fun
+https://stream.4fun.tv:8888/hd/4fun.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZEWHe1B.png",4 Fun Dance
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EwUoWWu.png",Impact TV 2
+https://online.tvimpact.live/hls/impact_tv2.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2Wnsf6V.png",MUSIC +
+https://www.musicplustv.hu/musicplus-hls.php?f=live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mohxgzu.png",Persiana Beats
+https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/13C3CPr.png",Panik TV
+https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JWFOYuD.png",Play TV
+http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/W3sGgWd.png",MAD TV
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dCMIG98.png",Planeta 4K
+http://185.97.73.187:11000/play/planeta4k/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bnrKJYe.png",Magic TV Bulgaria
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9izrr4d.png",Magic TV Romania
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EazL8w7.png",Bridge Deluxe
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pgCA35z.png",Deluxe Lounge
@@ -218,6 +211,9 @@ https://jmp2.uk/stvp-CHAJ0500413A
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/slwbux7.png",Number 1 Aşk
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yOoPiAa.png",Ocko Star
+https://dash2.antik.sk/live/test_ocko_star/playlist.m3u8
+#http://88.212.7.14/live/test_ocko_star/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BZIT6SF.png",Music Box 80s
 #http://57.128.231.171:8080/229/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJeKucp.png",Music Box Classic
