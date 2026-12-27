@@ -205,8 +205,6 @@ http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 http://185.97.73.187:11000/play/planeta4k/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bnrKJYe.png",Magic TV Bulgaria
 https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9izrr4d.png",Magic TV Romania
-https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EazL8w7.png",Bridge Deluxe
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pgCA35z.png",Deluxe Lounge
@@ -273,10 +271,10 @@ https://stream-live.lrt.lt/klasika/master.m3u8
 #https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FpyvW4X.png",iHeart 90s
 https://dbrb49pjoymg4.cloudfront.net/10001/9995100/hls/hls.m3u8?ads.xumo_channelId=9995100
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FpyvW4X.png",iHeart Country Classics
-https://dbrb49pjoymg4.cloudfront.net/10001/99951464/hls/hls.m3u8?ads.xumo_channelId=99951464
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FpyvW4X.png",iHeart Country
 https://dbrb49pjoymg4.cloudfront.net/10001/9995102/hls/hls.m3u8?ads.xumo_channelId=9995102
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FpyvW4X.png",iHeart Country Classics
+https://dbrb49pjoymg4.cloudfront.net/10001/99951464/hls/hls.m3u8?ads.xumo_channelId=99951464
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FpyvW4X.png",iHeart Hip Hop Beats
 https://dbrb49pjoymg4.cloudfront.net/10001/9995103/hls/hls.m3u8?ads.xumo_channelId=9995103
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nh1k5RC.png",Stingray Classica
