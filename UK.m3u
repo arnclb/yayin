@@ -9,7 +9,7 @@ http://41.180.140.146:4203/bysid/20810
 http://185.19.191.4:8090/ITV2/index.m3u8
 #http://185.19.191.181:8090/ITV2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JuyM2z5.png",ITV3
-
+http://94.130.33.171:8089/24/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DYI4IA2.png",ITV4
 http://41.180.140.146:4203/bysid/20825
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jS0i8mj.png",Channel 4
@@ -19,17 +19,17 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest.mpd
 #https://viamotionhsi.netplus.ch/live/eds/channel4/browser-dash/channel4.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GGfsy0J.png",Channel 5
-
+http://94.130.33.171:8089/12/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2FWzNY6.png",U&Dave
-
+http://94.130.33.171:8089/30/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uazjv8g.png",U&Alibi
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r3pqSHl.png",U&Yesterday
-
+http://94.130.33.171:8089/44/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/puBkpGj.png",U&W
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/K1GKUug.png",U&Eden
-
+http://94.130.33.171:8089/45/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cGBJx59.png",U&Drama
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cx5YcAU.png",More4
@@ -53,15 +53,15 @@ https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest.mpd
 #https://viamotionhsi.netplus.ch/live/eds/film4/browser-dash/film4.mpd
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Pi7so2l.png",5USA
-
+http://94.130.33.171:8089/32/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PI11s9s.png",5STAR
-
+http://94.130.33.171:8089/31/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WJ9xR6l.png",5SELECT
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GCh8w8w.png",5ACTION
-
+http://94.130.33.171:8089/54/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pQ3xjRU.png",Sky Mix
-
+http://94.130.33.171:8089/43/mpegts
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4FyoHYh.png",PBS America
 http://185.19.191.4:8090/PBS/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QN0SMt4.png",Virgin Media One
