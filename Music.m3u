@@ -36,7 +36,7 @@ http://178.134.1.158:8081/BRIDGE/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EVtWQLd.png",MCM Top
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DLIbUMx.png",Trace Urban International
 https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DLIbUMx.png",Trace Urban France
@@ -54,9 +54,9 @@ http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4Ww7CsR.png",1HD Music Television
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/N0eH0Cg.png",Eska TV
-http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pZAFshQ.png",Eska TV Extra
-http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GLc4qrc.png",Europa Plus TV
 #EXTVLCOPT:http-referrer=https://europaplustv.com/
 https://ad-hls-europaplus-ref.cdnvideo.ru/europaplus/eurptv2_site.smil/playlist.m3u8?zoid=srw2
@@ -248,7 +248,7 @@ https://live.duhnet.tv//S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rLIBylg.png",Metal.Rocks
 https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8?ads_amagi_channel_id=1063&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=entertainment&ads_content_livestream=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_extra_eids=&ads_gam_correlator=&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=&ads_inv_partner_domain=rakuten.tv&ads_ip=172.71.102.95&ads_market=nl&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_prodq=1&ads_rating=12&ads_rtv_channel_name=metal-rocks_nl&ads_rtv_content_id=7201&ads_rtv_content_language=&ads_rtvid=271863&ads_streaming_id=ea79ba8d-680f-4837-a346-895c419b6dbe&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_m
 #EXTINF:-1 tvg-logo="https://i.imgur.com/o0Fg19Q.png",Eska Rock TV
-http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MHuwct2.png",Bridge Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PcRruuC.png",Radio Capital TV
