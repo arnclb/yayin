@@ -75,8 +75,6 @@ https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/02cDIBi.png",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZM4PSyq.png",Number 1 Dance
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fiB1VYc.png",Kiss TV
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ccdwsWj.png",Company TV
@@ -84,6 +82,8 @@ https://company.fluid.stream/CompanyTV/livestream/index.m3u8
 #https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GwATd3Y.png",Mooz Hits
 http://91.235.165.117:8001/play/a06g/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aX70RD2.png",Mooz Dance
+http://91.235.165.117:8001/play/a07s/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7Y2X92m.png",4ever Music
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KfFqYQi.png",Radio Ibiza TV
@@ -189,8 +189,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198
 https://stream.4fun.tv:8888/hd/4fun.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZEWHe1B.png",4 Fun Dance
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EwUoWWu.png",Impact TV 2
-https://online.tvimpact.live/hls/impact_tv2.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Wnsf6V.png",MUSIC +
 https://www.musicplustv.hu/musicplus-hls.php?f=live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mohxgzu.png",Persiana Beats
